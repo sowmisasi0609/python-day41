@@ -1,0 +1,5 @@
+INFO: Server started successfully
+ERROR: Database connection failed
+WARNING: High memory usage detected
+ERROR: User authentication failed
+INFO: Request processed successfully

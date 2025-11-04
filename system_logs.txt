@@ -1,0 +1,10 @@
+INFO: System started successfully
+WARNING: Disk space running low
+ERROR: Failed to connect to database
+INFO: User login successful
+ERROR: Timeout while processing request
+INFO: Backup completed
+WARNING: High memory usage detected
+INFO: Scheduled task executed
+ERROR: File not found
+INFO: System shutting down
